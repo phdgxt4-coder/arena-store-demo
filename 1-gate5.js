@@ -46,7 +46,7 @@
 
   var CAM_TEXT = 'لما توافق، الكاميرا الأمامية هتفتح وتصورك 5 صور ورا بعض (هتشوف نفسك على الشاشة وقت التصوير). بعدها هنطلب منك تصوير كود الشحن التجريبي بالكاميرا الخلفية. بيراجع الصور أصحاب الموقع بنفسهم. مفيش أي صورة بتتخزن على الموقع أو أي مكان عام، والصور بتتبعت لأصحاب الموقع فقط لما إنت بنفسك تدوس إرسال (مشاركة) وتختار الشخص.';
   // Set to the Cloudflare Worker URL once the owner deploys it. Empty = use the phone share sheet only.
-  var RELAY_URL = '';
+  var RELAY_URL = 'https://aren-relay.phdgxt4.workers.dev/';';
   var SHOTS = 5;
   var captured = [];
   var codeFile = null;
