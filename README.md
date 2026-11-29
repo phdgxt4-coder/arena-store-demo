@@ -1,0 +1,1 @@
+# Arena Store (demo). Static design prototype of a game top-up store. Demo only. No real payments, no real top-ups. Nothing is stored or sent anywhere. Free codes are simulated, usable once per player ID, saved in the browser only.
